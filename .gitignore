@@ -1,0 +1,13 @@
+# Evitar subir archivos temporales de LaTeX y del IDE
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+.idea/
