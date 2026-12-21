@@ -1,0 +1,60 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="ANEHH5HYdK2rMXJ-y3mU">
+    <mxGraphModel dx="938" dy="1004" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="CdUnyuH8lxJW0LHLrv0w-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;Centros de acopio&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="50" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="CdUnyuH8lxJW0LHLrv0w-8" edge="1" parent="1" source="CdUnyuH8lxJW0LHLrv0w-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;dashPattern=8 8;" target="CdUnyuH8lxJW0LHLrv0w-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CdUnyuH8lxJW0LHLrv0w-9" connectable="0" parent="CdUnyuH8lxJW0LHLrv0w-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Evento" vertex="1">
+          <mxGeometry relative="1" x="-0.0283" y="2" as="geometry">
+            <mxPoint x="1" y="-8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CdUnyuH8lxJW0LHLrv0w-10" edge="1" parent="1" source="CdUnyuH8lxJW0LHLrv0w-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;" target="CdUnyuH8lxJW0LHLrv0w-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CdUnyuH8lxJW0LHLrv0w-11" connectable="0" parent="CdUnyuH8lxJW0LHLrv0w-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="réplica" vertex="1">
+          <mxGeometry relative="1" x="-0.131" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CdUnyuH8lxJW0LHLrv0w-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;Monolito modular&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="270" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="CdUnyuH8lxJW0LHLrv0w-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;Portal compradores&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="270" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="CdUnyuH8lxJW0LHLrv0w-12" edge="1" parent="1" source="CdUnyuH8lxJW0LHLrv0w-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;dashPattern=8 8;" target="CdUnyuH8lxJW0LHLrv0w-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CdUnyuH8lxJW0LHLrv0w-13" connectable="0" parent="CdUnyuH8lxJW0LHLrv0w-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="tarea" vertex="1">
+          <mxGeometry relative="1" x="-0.1586" y="2" as="geometry">
+            <mxPoint x="8" y="-8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CdUnyuH8lxJW0LHLrv0w-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;Cola (RabbitMQ)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="490" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="CdUnyuH8lxJW0LHLrv0w-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;Certificados&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="710" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="CdUnyuH8lxJW0LHLrv0w-6" edge="1" parent="1" source="CdUnyuH8lxJW0LHLrv0w-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="CdUnyuH8lxJW0LHLrv0w-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="440" y="470" as="sourcePoint" />
+            <mxPoint x="490" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CdUnyuH8lxJW0LHLrv0w-7" connectable="0" parent="CdUnyuH8lxJW0LHLrv0w-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="REST" vertex="1">
+          <mxGeometry relative="1" x="-0.2116" y="1" as="geometry">
+            <mxPoint x="11" y="-19" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
