@@ -222,10 +222,10 @@
 \end{respuesta}
 
 \begin{respuesta}[d.2 -- Justificación]
-	\textbf{Cómo evito que el portal afecte al registro de lotes:} \guia{Separando las cosas en distintos servidores. El portal de compradores y su copia van en el servidor S3, por eso toda la carga de }
+	\textbf{Cómo evito que el portal afecte al registro de lotes:} \guia{Separando las cosas en distintos servidores. El portal de compradores y su copia van en el servidor S3, por eso toda la carga de las consultas extanjeras se queda ahí. De esa manera el servidor S1 queda libre para que los 5 centros de acopio puedan seguir registrando los 3000 lotes diarios sin ponerse lentos}
 	\vspace{0.8cm}
 
-	\textbf{Cómo actualizo un servicio sin perder datos:} \guia{...}
+	\textbf{Cómo actualizo un servicio sin perder datos:} \guia{Los datos importantes no se guardan dentro de los contenedores de la aplicación si no en volúmenes persistentes, es decir en las bases de datos y en RabbitMQ, por ello, cuando se necesita actualizar algún programa, solo se reinicia o cambia dicho contenedor sin borrar los datos. Además, mientras algo se encuentre reiniciándose, RabbitMQ guarda los mensajes en espera para que no se pierdan}
 	\vspace{0.8cm}
 \end{respuesta}
 
@@ -233,14 +233,14 @@
 \inciso{e}{0,5/10, Unidad I} Cuando un centro de acopio pierde el internet durante 40 minutos, el sistema queda dividido en dos partes que no se comunican. Decide qué debe priorizar el sistema en ese momento: \textbf{seguir registrando lotes}, aunque la sede central vea datos desactualizados (disponibilidad), o \textbf{rechazar registros} hasta que vuelva la conexión (consistencia). Justifica tu decisión con el modelo CAP. Explica cómo se pondrían de acuerdo los datos cuando vuelva la conexión, por ejemplo qué pasa si el mismo lote se registró dos veces.
 
 \begin{respuesta}[e -- Decisión según el modelo CAP]
-	\textbf{Mi sistema prioriza:} \guia{disponibilidad (AP) / consistencia (CP).}\\
-	\textbf{Justificación con el modelo CAP y los datos del caso:} \guia{...}
+	\textbf{Mi sistema prioriza:} \guia{disponibilidad (AP)}\\
+	\textbf{Justificación con el modelo CAP y los datos del caso:} \guia{El modelo CAP indica que cuando se corta la conexión entre partes del sistema (en este caso sería cuando un centro se queda sin internet entre 10 y 40 minutos), se debe elegir entre seguir atendiendo o bloquear todo para mantener los datos iguales a ese instante. En el caso de CacaoTrack, considero mejor priorizar la disponibilidad (AP) porque los 5 centros de acopio deben seguir guardando lotes de forma local para no frenar su trabajo ni perder parte de su cosecha, aunque en la sede central los datos tarden un rato en verse actualizados}
 	\vspace{1.0cm}
 
-	\textbf{Cómo se reconcilian los datos al volver la conexión:} \guia{...}
+	\textbf{Cómo se reconcilian los datos al volver la conexión:} \guia{Cuando vuelve el internet, el equipo local de cada centro envía automáticamente los lotes que guardó localmente en el mismo orden que fueron registrados. Si algún dato tuvo cambios en otro lugar, se dejaría el más reciente o se marcaría de alguna manera para que alguien lo revise manualmente}
 	\vspace{1.0cm}
 
-	\textbf{Cómo evito que un lote quede registrado dos veces:} \guia{...}
+	\textbf{Cómo evito que un lote quede registrado dos veces:} \guia{Al momento de crear un lote en el centro de acopio, el sistema le asigna un código único. En la base de datos principal dicho código no se puede repetir, de esta manera, si el internet falla a mitad de un envío y el lote se envía dos veces, el servidor detecta que ya existe y no lo duplica, simplemente confirma que ya estaba guardado}
 	\vspace{0.8cm}
 \end{respuesta}
 
